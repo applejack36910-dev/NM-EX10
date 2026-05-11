@@ -1,0 +1,4 @@
+com\example\ex10\service\OrderService.class
+com\example\ex10\controller\OrderController.class
+com\example\ex10\aspect\LoggingAspect.class
+com\example\ex10\Ex10Application.class
